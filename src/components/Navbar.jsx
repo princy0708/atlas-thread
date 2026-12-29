@@ -33,9 +33,7 @@ export default function Navbar() {
     <header className="navbar-wrap" id="top">
       <nav className="navbar glass-panel" aria-label="Primary Navigation">
         <a href="#home" className="brand">
-          <span className="brand-emblem" aria-hidden="true">
-            AT
-          </span>
+          <img src="/images/logo.jpg" alt="Atlas Thread Logo" className="brand-emblem" />
           <span className="brand-text">
             <strong>Atlas Thread</strong>
             <small>Quality Threads</small>

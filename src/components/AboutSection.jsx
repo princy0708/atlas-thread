@@ -57,14 +57,6 @@ export default function AboutSection() {
                 alt="Bhaskar Sharma — Atlas Thread"
                 className="founder-photo"
               />
-              <div className="legacy-stamp glass-card">
-                <strong>50</strong>
-                <span>
-                  Years
-                  <br />
-                  Legacy
-                </span>
-              </div>
             </div>
             <div className="photo-caption">
               <h3>Bhaskar Sharma</h3>

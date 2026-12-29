@@ -270,17 +270,14 @@ a {
 }
 
 .brand-emblem {
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
-  display: grid;
-  place-items: center;
-  font-weight: 800;
-  font-size: 0.9rem;
-  letter-spacing: 0.04em;
-  background: linear-gradient(135deg, var(--accent-crimson), #f59e0b);
-  color: #fff;
-  box-shadow: 0 6px 16px rgba(225, 29, 72, 0.28);
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 6px 16px rgba(225, 29, 72, 0.25);
 }
 
 .brand-text {
@@ -627,27 +624,34 @@ a {
 
 .about-grid {
   display: grid;
-  grid-template-columns: 1.12fr 0.88fr;
+  grid-template-columns: 1.15fr 0.85fr;
   gap: 32px;
-  align-items: stretch;
+  align-items: center;
 }
 
 .about-photo-card {
-  padding: 22px;
+  padding: 20px;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  align-items: center;
+  justify-content: center;
 }
 
 .photo-frame {
   position: relative;
+  width: 100%;
   border-radius: 20px;
   overflow: hidden;
   border: 1px solid rgba(15, 23, 42, 0.08);
+  background: rgba(255, 255, 255, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .founder-photo {
   width: 100%;
+  max-height: 480px;
   height: auto;
   display: block;
   object-fit: contain;
