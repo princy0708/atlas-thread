@@ -1,7 +1,7 @@
 export const ROTARY_ITEMS = [
   {
     src: "/images/img-01.jpeg",
-    alt: "Atlas Super 300 Mtr Spun Polyester Thread - 50 Years Anniversary",
+    alt: "Atlas Super 300 Mtr Spun Polyester Thread",
     caption: "Atlas Super · 300 Mtr"
   },
   {
@@ -57,7 +57,7 @@ const SIGNATURE_PRODUCTS = [
     category: "polyester",
     src: "/images/img-01.jpeg",
     alt: "Atlas Super 300 Mtr Spun Polyester Thread",
-    tag: "50 Years Edition",
+    tag: "Super Series",
     tagGold: false,
     title: "Atlas Super · 300 Mtr",
     description: "Flagship spun polyester thread crafted for smooth, high-speed tailoring and lasting seams.",

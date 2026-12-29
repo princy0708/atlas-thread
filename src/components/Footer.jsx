@@ -13,12 +13,12 @@ export default function Footer() {
                 </span>
                 <span className="brand-text">
                   <strong>Atlas Thread</strong>
-                  <small>50 Years of Excellence</small>
+                  <small>Threads Industry</small>
                 </span>
               </div>
               <p>
                 Processed by <strong>Atlas Threads Industry (India)</strong>. Crafting high-tenacity spun polyester and
-                heavy-duty threads trusted across India for 50 years.
+                heavy-duty threads trusted across India.
               </p>
             </div>
 
@@ -29,7 +29,7 @@ export default function Footer() {
                   <a href="#home">Home</a>
                 </li>
                 <li>
-                  <a href="#about">About (50-Year Legacy)</a>
+                  <a href="#about">About Us</a>
                 </li>
                 <li>
                   <a href="#products">Products</a>
@@ -83,7 +83,7 @@ export default function Footer() {
 
           <div className="footer-bottom">
             <p>&copy; {currentYear} Atlas Thread Industry (India). All rights reserved.</p>
-            <p className="heritage-note">Proudly Made in India · 50 Years Anniversary</p>
+            <p className="heritage-note">Proudly Made in India</p>
           </div>
         </div>
       </div>

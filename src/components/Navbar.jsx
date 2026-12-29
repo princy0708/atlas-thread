@@ -38,7 +38,7 @@ export default function Navbar() {
           </span>
           <span className="brand-text">
             <strong>Atlas Thread</strong>
-            <small>50 Years Legacy</small>
+            <small>Quality Threads</small>
           </span>
         </a>
 

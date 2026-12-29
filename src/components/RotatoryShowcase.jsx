@@ -5,9 +5,9 @@ export default function RotatoryShowcase({ onOpenLightbox }) {
     <section className="rotatory-section" aria-label="3D Rotating Thread Showcase">
       <div className="container">
         <div className="rotatory-header">
-          <span className="pill-badge">50th Anniversary Showcase</span>
+          <span className="pill-badge">Thread Collection Showcase</span>
           <p className="rotatory-subtitle">
-            Spinning strength, color, and trust for half a century — hover any spool card to pause &amp; inspect
+            Spinning strength, color, and precision — hover any spool card to pause &amp; inspect
           </p>
         </div>
 
@@ -29,8 +29,8 @@ export default function RotatoryShowcase({ onOpenLightbox }) {
           <div className="rotatory-core glass-panel" aria-hidden="true">
             <div className="core-ring" />
             <div className="core-text">
-              <span>50</span>
-              <small>YEARS</small>
+              <span>AT</span>
+              <small>THREADS</small>
             </div>
           </div>
         </div>

@@ -5,14 +5,14 @@ export default function HeroSection() {
         <div className="hero-grid glass-panel">
           <div className="hero-content">
             <div className="hero-badges">
-              <span className="pill-badge gold-badge">Est. 50+ Years Ago</span>
+              <span className="pill-badge gold-badge">Atlas Thread India</span>
               <span className="pill-badge">Make in India</span>
               <span className="pill-badge">TEX 25 · TKT-60</span>
             </div>
 
             <h1>
               Threads Woven With
-              <span className="gradient-text">50 Years of Legacy</span>
+              <span className="gradient-text">Strength &amp; Precision</span>
             </h1>
 
             <p className="hero-desc">
@@ -26,14 +26,14 @@ export default function HeroSection() {
                 Explore Our Threads
               </a>
               <a href="#about" className="btn-glass">
-                Our 50-Year Story
+                About Us
               </a>
             </div>
 
             <div className="hero-metrics">
               <div className="metric-item glass-card">
-                <strong>50+</strong>
-                <span>Years of Trust</span>
+                <strong>TEX 25</strong>
+                <span>TKT-60 Precision</span>
               </div>
               <div className="metric-item glass-card">
                 <strong>100+</strong>
