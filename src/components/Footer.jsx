@@ -8,7 +8,7 @@ export default function Footer() {
           <div className="footer-grid">
             <div className="footer-brand">
               <div className="brand">
-                <img src="/images/logo.jpg" alt="Atlas Thread Logo" className="brand-emblem" />
+                <img src="/images/logo.jpg?v=2" alt="Atlas Thread Logo" className="brand-emblem" />
                 <span className="brand-text">
                   <strong>Atlas Thread</strong>
                   <small>Threads Industry</small>
