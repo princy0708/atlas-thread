@@ -63,11 +63,11 @@ export default function Footer() {
               <ul className="contact-list">
                 <li>
                   <span className="label">Phone:</span>
-                  <a href="tel:+919876543210">+91 98765 43210</a>
+                  <a href="tel:+918813034500">+91 88130 34500</a>
                 </li>
                 <li>
                   <span className="label">Email:</span>
-                  <a href="mailto:info@atlasthreads.in">info@atlasthreads.in</a>
+                  <a href="mailto:bhaskarsharma375@gmail.com">bhaskarsharma375@gmail.com</a>
                 </li>
                 <li>
                   <span className="label">Address:</span>

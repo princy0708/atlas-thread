@@ -68,7 +68,7 @@ export default function ContactSection() {
                     type="tel"
                     id="phone"
                     name="phone"
-                    placeholder="e.g. +91 98765 43210"
+                    placeholder="e.g. +91 88130 34500"
                     value={formData.phone}
                     onChange={handleChange}
                     required
@@ -83,7 +83,7 @@ export default function ContactSection() {
                     type="email"
                     id="email"
                     name="email"
-                    placeholder="e.g. orders@atlasthreads.in"
+                    placeholder="e.g. bhaskarsharma375@gmail.com"
                     value={formData.email}
                     onChange={handleChange}
                     required
