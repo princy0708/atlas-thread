@@ -11,7 +11,7 @@ export const ROTARY_ITEMS = [
   },
   {
     src: "/images/img-15.jpeg",
-    alt: "100-Tube Vibrant Multi-Color Thread Box",
+    alt: "Vibrant Multi-Color Thread Box",
     caption: "100-Shade Master Box"
   },
   {
@@ -44,7 +44,7 @@ export const ROTARY_ITEMS = [
 export const PRODUCT_FILTERS = [
   { id: "all", label: "All Products" },
   { id: "polyester", label: "Spun Polyester" },
-  { id: "boxes", label: "100-Tube Color Boxes" },
+  { id: "boxes", label: "Color Boxes" },
   { id: "bundles", label: "1x5 & LL Bundles" },
   { id: "cones", label: "Industrial Cones" },
   { id: "shades", label: "Shade Cards" },
@@ -61,7 +61,7 @@ const SIGNATURE_PRODUCTS = [
     tagGold: false,
     title: "Atlas Super · 300 Mtr",
     description: "Flagship spun polyester thread crafted for smooth, high-speed tailoring and lasting seams.",
-    specs: ["Spun Polyester", "100 Tubes / Box"]
+    specs: ["Spun Polyester", "100 Pcs / Box"]
   },
   {
     id: "sig-2",
@@ -82,8 +82,8 @@ const SIGNATURE_PRODUCTS = [
     tag: "Compact Pack",
     tagGold: false,
     title: "Atlas New Pack · 185 Mtr",
-    description: "Convenient 185-meter retail & studio tubes packed in vibrant 100-piece assortments.",
-    specs: ["185 Meters", "100 Tubes"]
+    description: "Convenient 185-meter retail & studio packs in vibrant 100-piece assortments.",
+    specs: ["185 Meters", "100 Pcs"]
   },
   {
     id: "sig-4",
