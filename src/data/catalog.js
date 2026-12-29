@@ -43,15 +43,50 @@ export const ROTARY_ITEMS = [
 
 export const PRODUCT_FILTERS = [
   { id: "all", label: "All Products" },
+  { id: "800m", label: "Atlas 800 Mtr" },
   { id: "polyester", label: "Spun Polyester" },
   { id: "boxes", label: "Color Boxes" },
   { id: "bundles", label: "1x5 & LL Bundles" },
   { id: "cones", label: "Industrial Cones" },
   { id: "shades", label: "Shade Cards" },
+  { id: "stock", label: "Stock & Inventory" },
   { id: "heavy", label: "Heavy Duty" }
 ];
 
 const SIGNATURE_PRODUCTS = [
+  {
+    id: "sig-800m",
+    category: "800m",
+    src: "/images/WhatsApp Image 2026-12-29 at 1.57.12 PM.jpeg",
+    alt: "Atlas 800 Mtr Super Fine 40 Pieces",
+    tag: "Super Fine",
+    tagGold: true,
+    title: "Atlas 800 Mtr · Super Fine",
+    description: "Super Fine 800-meter spun polyester thread box with 40 precision-wound pieces for high-speed tailoring and lasting seams.",
+    specs: ["800 Meters", "40 Pieces", "Super Fine"]
+  },
+  {
+    id: "sig-pgreen",
+    category: "polyester",
+    src: "/images/WhatsApp Image 2026-12-29 at 1.57.19 PM.jpeg",
+    alt: "Power Green Poly 300 Mtr Base Quality 100 Pcs",
+    tag: "Base Quality",
+    tagGold: false,
+    title: "Power Green Poly · 300 Mtr",
+    description: "Power Green Poly — reliable base-quality 300-meter spun polyester thread packed 100 pieces per box.",
+    specs: ["300 Meters", "100 Pcs", "Base Quality"]
+  },
+  {
+    id: "sig-stock",
+    category: "stock",
+    src: "/images/WhatsApp Image 2026-12-29 at 1.57.18 PM.jpeg",
+    alt: "Atlas Thread Bulk Stock & Inventory",
+    tag: "Ready Stock",
+    tagGold: false,
+    title: "Factory Stock & Inventory",
+    description: "Large-scale ready inventory of Atlas spun polyester boxes, Do Hathi Chhap, and bulk wholesale cartons.",
+    specs: ["Bulk Inventory", "Ready Dispatch"]
+  },
   {
     id: "sig-1",
     category: "polyester",
@@ -230,7 +265,46 @@ const EXTRA_ITEMS_RAW = [
   { file: "WhatsApp Image 2026-12-29 at 10.33.21 AM (1).jpeg", cat: "shades", label: "Thread Swatches", tag: "Shades", desc: "Curated pastel & deep shade swatches by Atlas Thread." },
   { file: "WhatsApp Image 2026-12-29 at 10.33.22 AM.jpeg", cat: "shades", label: "Fancy Yarn Card", tag: "Shades", desc: "Fancy yarn AB-series swatch card for specialty weaves." },
   { file: "WhatsApp Image 2026-12-29 at 10.33.22 AM (1).jpeg", cat: "shades", label: "Fancy Yarn Card", tag: "Shades", desc: "Textured fancy yarn shade samples for boutique orders." },
-  { file: "WhatsApp Image 2026-12-29 at 10.33.23 AM.jpeg", cat: "shades", label: "Complete Swatch Card", tag: "Shades", desc: "Full-spectrum shade card for wholesale & export matching." }
+  { file: "WhatsApp Image 2026-12-29 at 10.33.23 AM.jpeg", cat: "shades", label: "Complete Swatch Card", tag: "Shades", desc: "Full-spectrum shade card for wholesale & export matching." },
+
+  // Stock & Inventory (10 additional)
+  { file: "WhatsApp Image 2026-12-29 at 1.57.08 PM.jpeg", cat: "stock", label: "Stock & Inventory", tag: "Stock", desc: "Stacked Atlas Super & color box inventory ready for dispatch." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.08 PM (1).jpeg", cat: "stock", label: "Stock & Inventory", tag: "Stock", desc: "Bulk wholesale Atlas thread stock at our store." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.09 PM.jpeg", cat: "stock", label: "Stock & Inventory", tag: "Stock", desc: "Packed Atlas Super 300m orange box cartons ready for orders." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.09 PM (1).jpeg", cat: "stock", label: "Stock & Inventory", tag: "Stock", desc: "High-volume Atlas thread stock arranged for bulk buyers." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.09 PM (2).jpeg", cat: "stock", label: "Stock & Inventory", tag: "Stock", desc: "Fresh Atlas thread carton inventory ready to ship." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.10 PM.jpeg", cat: "stock", label: "Stock & Inventory", tag: "Stock", desc: "Wholesale Atlas thread boxes stacked for counter supply." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.10 PM (1).jpeg", cat: "stock", label: "Stock & Inventory", tag: "Stock", desc: "Warehouse stock of Atlas spun polyester boxes." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.10 PM (2).jpeg", cat: "stock", label: "Stock & Inventory", tag: "Stock", desc: "Bulk yarn & box inventory maintained year-round." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.11 PM.jpeg", cat: "stock", label: "Warehouse Yarn Stock", tag: "Stock", desc: "Full warehouse racks stocked with multi-shade yarn bundles." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.11 PM (1).jpeg", cat: "stock", label: "Warehouse Yarn Stock", tag: "Stock", desc: "Organized multi-color yarn bundle inventory." },
+
+  // Atlas 800 Mtr · Super Fine · 40 Pieces (8 additional)
+  { file: "WhatsApp Image 2026-12-29 at 1.57.12 PM (1).jpeg", cat: "800m", label: "Atlas 800 Mtr · Super Fine", tag: "800 Mtr", desc: "Super Fine 800m spun polyester · 40 pieces per box." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.12 PM (2).jpeg", cat: "800m", label: "Atlas 800 Mtr · Super Fine", tag: "800 Mtr", desc: "Super Fine 800m spun polyester · 40 pieces per box." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.13 PM.jpeg", cat: "800m", label: "Atlas 800 Mtr · Super Fine", tag: "800 Mtr", desc: "Super Fine 800m spun polyester · 40 pieces per box." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.13 PM (1).jpeg", cat: "800m", label: "Atlas 800 Mtr · Super Fine", tag: "800 Mtr", desc: "Super Fine 800m spun polyester · 40 pieces per box." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.13 PM (2).jpeg", cat: "800m", label: "Atlas 800 Mtr · Super Fine", tag: "800 Mtr", desc: "Super Fine 800m spun polyester · 40 pieces per box." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.14 PM.jpeg", cat: "800m", label: "Atlas 800 Mtr · Super Fine", tag: "800 Mtr", desc: "Super Fine 800m spun polyester · 40 pieces per box." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.14 PM (1).jpeg", cat: "800m", label: "Atlas 800 Mtr · Super Fine", tag: "800 Mtr", desc: "Super Fine 800m spun polyester · 40 pieces per box." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.14 PM (2).jpeg", cat: "800m", label: "Atlas 800 Mtr · Super Fine", tag: "800 Mtr", desc: "Super Fine 800m spun polyester · 40 pieces per box." },
+
+  // Color Box Stock & Power Green Poly (15 additional)
+  { file: "WhatsApp Image 2026-12-29 at 1.57.15 PM.jpeg", cat: "stock", label: "Color Box Inventory", tag: "Stock", desc: "Open multi-shade box stock ready for wholesale orders." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.15 PM (1).jpeg", cat: "stock", label: "Color Box Inventory", tag: "Stock", desc: "Assorted shade boxes inspected for consistent dye quality." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.16 PM.jpeg", cat: "stock", label: "Color Box Inventory", tag: "Stock", desc: "Complete line of deep, pastel & festive thread boxes." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.16 PM (1).jpeg", cat: "stock", label: "Color Box Inventory", tag: "Stock", desc: "Bulk color box inventory stocked at Atlas Thread." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.16 PM (2).jpeg", cat: "stock", label: "Color Box Inventory", tag: "Stock", desc: "Ready-to-ship assorted thread boxes for distributors." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.17 PM.jpeg", cat: "stock", label: "Color Box Inventory", tag: "Stock", desc: "Curated box stock with uniform winding and finish." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.17 PM (1).jpeg", cat: "stock", label: "Color Box Inventory", tag: "Stock", desc: "High-volume Atlas thread boxes arranged by shade family." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.17 PM (2).jpeg", cat: "stock", label: "Color Box Inventory", tag: "Stock", desc: "Wholesale box assortment ready for pan-India dispatch." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.18 PM (1).jpeg", cat: "stock", label: "Atlas Carton Stack", tag: "Stock", desc: "Full stack of Atlas yellow & orange boxes in stock." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.18 PM (2).jpeg", cat: "stock", label: "Atlas Carton Stack", tag: "Stock", desc: "Bulk carton stock of Atlas spun polyester threads." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.19 PM (1).jpeg", cat: "polyester", label: "Power Green Poly", tag: "Base Quality", desc: "Power Green Poly · 300 mtr · 100 pcs base quality box." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.19 PM (2).jpeg", cat: "polyester", label: "Power Green Poly", tag: "Base Quality", desc: "Power Green Poly · 300 mtr · 100 pcs base quality box." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.20 PM.jpeg", cat: "polyester", label: "Power Green Poly", tag: "Base Quality", desc: "Power Green Poly · 300 mtr · 100 pcs base quality box." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.20 PM (1).jpeg", cat: "polyester", label: "Power Green Poly", tag: "Base Quality", desc: "Power Green Poly · 300 mtr · 100 pcs base quality box." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.20 PM (2).jpeg", cat: "polyester", label: "Power Green Poly", tag: "Base Quality", desc: "Power Green Poly · 300 mtr · 100 pcs base quality box." }
 ];
 
 export const ALL_PRODUCTS = [

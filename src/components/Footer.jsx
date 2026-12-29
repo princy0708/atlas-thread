@@ -51,6 +51,12 @@ export default function Footer() {
                   <a href="#products">Atlas New Pack 185 Mtr</a>
                 </li>
                 <li>
+                  <a href="#products">Atlas 800mtr</a>
+                </li>
+                <li>
+                  <a href="#products">Power Green Poly</a>
+                </li>
+                <li>
                   <a href="#products">Do Hathi Chhap No. 10</a>
                 </li>
               </ul>
@@ -61,7 +67,8 @@ export default function Footer() {
               <ul className="contact-list">
                 <li>
                   <span className="label">Phone:</span>
-                  <a href="tel:+918813034500">+91 88130 34500</a>
+                  <a href="tel:+918813034500">+91 88130 34500</a>,{" "}
+                  <a href="tel:+919416721821">+91 94167 21821</a>
                 </li>
                 <li>
                   <span className="label">Email:</span>
