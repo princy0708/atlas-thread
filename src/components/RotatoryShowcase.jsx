@@ -25,14 +25,6 @@ export default function RotatoryShowcase({ onOpenLightbox }) {
               </figure>
             ))}
           </div>
-
-          <div className="rotatory-core glass-panel" aria-hidden="true">
-            <div className="core-ring" />
-            <div className="core-text">
-              <span>AT</span>
-              <small>THREADS</small>
-            </div>
-          </div>
         </div>
       </div>
     </section>

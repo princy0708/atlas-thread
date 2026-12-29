@@ -12,7 +12,6 @@ export default function AboutSection() {
 
         <div className="about-grid">
           <div className="about-story glass-panel">
-            <h3>This is a 50 Years Legacy of Ours</h3>
             <p>
               I am <strong>Bhaskar Sharma</strong>. For five decades, <strong>Atlas Thread</strong> has stood as a pillar of quality in Indian thread
               manufacturing. What began fifty years ago with a simple promise—to craft threads that never snap under
