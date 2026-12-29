@@ -11,32 +11,10 @@ export default function AboutSection() {
         </div>
 
         <div className="about-grid">
-          <div className="about-photo-card glass-panel">
-            <div className="photo-frame">
-              <img
-                src="/images/img-26.jpeg"
-                alt="Founder & Torchbearer of Atlas Thread"
-                className="founder-photo"
-              />
-              <div className="legacy-stamp glass-card">
-                <strong>50</strong>
-                <span>
-                  Years
-                  <br />
-                  Legacy
-                </span>
-              </div>
-            </div>
-            <div className="photo-caption">
-              <h3>Carrying Forward a 50-Year Legacy</h3>
-              <p>Atlas Thread Industry (India)</p>
-            </div>
-          </div>
-
           <div className="about-story glass-panel">
             <h3>This is a 50 Years Legacy of Ours</h3>
             <p>
-              For five decades, <strong>Atlas Thread</strong> has stood as a pillar of quality in Indian thread
+              I am <strong>Bhaskar Sharma</strong>. For five decades, <strong>Atlas Thread</strong> has stood as a pillar of quality in Indian thread
               manufacturing. What began fifty years ago with a simple promise—to craft threads that never snap under
               pressure and hold their color for generations—has grown into a trusted name across tailoring houses,
               apparel exporters, cobblers, bookbinders, and industrial workshops nationwide.
@@ -70,6 +48,28 @@ export default function AboutSection() {
                   <p>Processed in India under strict quality checks for 50 proud years.</p>
                 </div>
               </div>
+            </div>
+          </div>
+
+          <div className="about-photo-card glass-panel">
+            <div className="photo-frame">
+              <img
+                src="/images/img-26.jpeg"
+                alt="Bhaskar Sharma — Atlas Thread"
+                className="founder-photo"
+              />
+              <div className="legacy-stamp glass-card">
+                <strong>50</strong>
+                <span>
+                  Years
+                  <br />
+                  Legacy
+                </span>
+              </div>
+            </div>
+            <div className="photo-caption">
+              <h3>Bhaskar Sharma</h3>
+              <p>Atlas Thread Industry (India)</p>
             </div>
           </div>
         </div>

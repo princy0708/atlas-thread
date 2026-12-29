@@ -7,7 +7,6 @@ export default function HeroSection() {
             <div className="hero-badges">
               <span className="pill-badge gold-badge">Atlas Thread India</span>
               <span className="pill-badge">Make in India</span>
-              <span className="pill-badge">TEX 25 · TKT-60</span>
             </div>
 
             <h1>
@@ -32,8 +31,8 @@ export default function HeroSection() {
 
             <div className="hero-metrics">
               <div className="metric-item glass-card">
-                <strong>TEX 25</strong>
-                <span>TKT-60 Precision</span>
+                <strong>Premium</strong>
+                <span>High Tenacity</span>
               </div>
               <div className="metric-item glass-card">
                 <strong>100+</strong>

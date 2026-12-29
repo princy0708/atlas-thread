@@ -61,7 +61,7 @@ const SIGNATURE_PRODUCTS = [
     tagGold: false,
     title: "Atlas Super · 300 Mtr",
     description: "Flagship spun polyester thread crafted for smooth, high-speed tailoring and lasting seams.",
-    specs: ["TEX 25 / TKT-60", "100 Tubes / Box"]
+    specs: ["Spun Polyester", "100 Tubes / Box"]
   },
   {
     id: "sig-2",
