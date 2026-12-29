@@ -48,8 +48,7 @@ export const PRODUCT_FILTERS = [
   { id: "boxes", label: "Inventory" },
   { id: "bundles", label: "1x5 & LL Bundles" },
   { id: "cones", label: "Industrial Cones" },
-  { id: "shades", label: "Shade Cards" },
-  { id: "heavy", label: "Heavy Duty" }
+  { id: "shades", label: "Shade Cards" }
 ];
 
 const SIGNATURE_PRODUCTS = [
@@ -299,14 +298,14 @@ const EXTRA_ITEMS_RAW = [
   { file: "WhatsApp Image 2026-12-29 at 1.57.14 PM (2).jpeg", cat: "800m", label: "Atlas 800 Mtr · Super Fine", tag: "800 Mtr", desc: "Super Fine 800m spun polyester · 40 pieces per box." },
 
   // Color Box Stock & Power Green Poly (15 additional)
-  { file: "WhatsApp Image 2026-12-29 at 1.57.15 PM.jpeg", cat: "boxes", label: "Color Box Inventory", tag: "Stock", desc: "Open multi-shade box stock ready for wholesale orders." },
-  { file: "WhatsApp Image 2026-12-29 at 1.57.15 PM (1).jpeg", cat: "boxes", label: "Color Box Inventory", tag: "Stock", desc: "Assorted shade boxes inspected for consistent dye quality." },
-  { file: "WhatsApp Image 2026-12-29 at 1.57.16 PM.jpeg", cat: "boxes", label: "Color Box Inventory", tag: "Stock", desc: "Complete line of deep, pastel & festive thread boxes." },
-  { file: "WhatsApp Image 2026-12-29 at 1.57.16 PM (1).jpeg", cat: "boxes", label: "Color Box Inventory", tag: "Stock", desc: "Bulk color box inventory stocked at Atlas Thread." },
-  { file: "WhatsApp Image 2026-12-29 at 1.57.16 PM (2).jpeg", cat: "boxes", label: "Color Box Inventory", tag: "Stock", desc: "Ready-to-ship assorted thread boxes for distributors." },
-  { file: "WhatsApp Image 2026-12-29 at 1.57.17 PM.jpeg", cat: "boxes", label: "Color Box Inventory", tag: "Stock", desc: "Curated box stock with uniform winding and finish." },
-  { file: "WhatsApp Image 2026-12-29 at 1.57.17 PM (1).jpeg", cat: "boxes", label: "Color Box Inventory", tag: "Stock", desc: "High-volume Atlas thread boxes arranged by shade family." },
-  { file: "WhatsApp Image 2026-12-29 at 1.57.17 PM (2).jpeg", cat: "boxes", label: "Color Box Inventory", tag: "Stock", desc: "Wholesale box assortment ready for pan-India dispatch." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.15 PM.jpeg", cat: "boxes", label: "Inventory Stock", tag: "Stock", desc: "Open multi-shade box stock ready for wholesale orders." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.15 PM (1).jpeg", cat: "boxes", label: "Inventory Stock", tag: "Stock", desc: "Assorted shade boxes inspected for consistent dye quality." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.16 PM.jpeg", cat: "boxes", label: "Inventory Stock", tag: "Stock", desc: "Complete line of deep, pastel & festive thread boxes." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.16 PM (1).jpeg", cat: "boxes", label: "Inventory Stock", tag: "Stock", desc: "Bulk color box inventory stocked at Atlas Thread." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.16 PM (2).jpeg", cat: "boxes", label: "Inventory Stock", tag: "Stock", desc: "Ready-to-ship assorted thread boxes for distributors." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.17 PM.jpeg", cat: "boxes", label: "Inventory Stock", tag: "Stock", desc: "Curated box stock with uniform winding and finish." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.17 PM (1).jpeg", cat: "boxes", label: "Inventory Stock", tag: "Stock", desc: "High-volume Atlas thread boxes arranged by shade family." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.17 PM (2).jpeg", cat: "boxes", label: "Inventory Stock", tag: "Stock", desc: "Wholesale box assortment ready for pan-India dispatch." },
   { file: "WhatsApp Image 2026-12-29 at 1.57.18 PM (1).jpeg", cat: "boxes", label: "Atlas Carton Stack", tag: "Stock", desc: "Full stack of Atlas yellow & orange boxes in stock." },
   { file: "WhatsApp Image 2026-12-29 at 1.57.18 PM (2).jpeg", cat: "boxes", label: "Atlas Carton Stack", tag: "Stock", desc: "Bulk carton stock of Atlas spun polyester threads." },
   { file: "WhatsApp Image 2026-12-29 at 1.57.19 PM (1).jpeg", cat: "polyester", label: "Power Green Poly", tag: "Base Quality", desc: "Power Green Poly · 300 mtr · 100 pcs base quality box." },
