@@ -86,7 +86,7 @@ const SIGNATURE_PRODUCTS = [
   },
   {
     id: "sig-4",
-    category: "boxes",
+    category: "polyester",
     src: "/images/img-15.jpeg",
     alt: "100-Shade Vibrant Color Box",
     tag: "Bestseller",
@@ -97,7 +97,7 @@ const SIGNATURE_PRODUCTS = [
   },
   {
     id: "sig-5",
-    category: "boxes",
+    category: "polyester",
     src: "/images/img-16.jpeg",
     alt: "Atlas Super Assorted Box with Spools",
     tag: "Super Series",
@@ -108,7 +108,7 @@ const SIGNATURE_PRODUCTS = [
   },
   {
     id: "sig-6",
-    category: "boxes",
+    category: "polyester",
     src: "/images/img-10.jpeg",
     alt: "Pastel and Neutral Thread Box",
     tag: "Pastel & Neutral",
