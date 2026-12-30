@@ -37,7 +37,7 @@ export default function AboutSection() {
                 <span className="pillar-icon">&#10022;</span>
                 <div>
                   <h4>True-Tone Colorfast Dyeing</h4>
-                  <p>Over 100+ rich, wash-fast shades from subtle pastels to deep industrial blues.</p>
+                  <p>Over 4000+ rich, wash-fast shades from subtle pastels to deep industrial blues.</p>
                 </div>
               </div>
               <div className="pillar glass-card">

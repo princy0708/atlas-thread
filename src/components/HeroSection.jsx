@@ -35,7 +35,7 @@ export default function HeroSection() {
                 <span>High Tenacity</span>
               </div>
               <div className="metric-item glass-card">
-                <strong>100+</strong>
+                <strong>4000+</strong>
                 <span>Vibrant Shades</span>
               </div>
               <div className="metric-item glass-card">
