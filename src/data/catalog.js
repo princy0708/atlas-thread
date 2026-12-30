@@ -43,48 +43,14 @@ export const ROTARY_ITEMS = [
 
 export const PRODUCT_FILTERS = [
   { id: "all", label: "All Products" },
-  { id: "800m", label: "Atlas 800 Mtr" },
   { id: "polyester", label: "Spun Polyester" },
-  { id: "boxes", label: "Inventory" },
   { id: "bundles", label: "1x5 & LL Bundles" },
   { id: "cones", label: "Industrial Cones" },
-  { id: "shades", label: "Shade Cards" }
+  { id: "shades", label: "Shade Cards" },
+  { id: "boxes", label: "Inventory" }
 ];
 
 const SIGNATURE_PRODUCTS = [
-  {
-    id: "sig-800m",
-    category: "800m",
-    src: "/images/WhatsApp Image 2026-12-29 at 1.57.12 PM.jpeg",
-    alt: "Atlas 800 Mtr Super Fine 40 Pieces",
-    tag: "Super Fine",
-    tagGold: true,
-    title: "Atlas 800 Mtr · Super Fine",
-    description: "Super Fine 800-meter spun polyester thread box with 40 precision-wound pieces for high-speed tailoring and lasting seams.",
-    specs: ["800 Meters", "40 Pieces", "Super Fine"]
-  },
-  {
-    id: "sig-pgreen",
-    category: "polyester",
-    src: "/images/WhatsApp Image 2026-12-29 at 1.57.19 PM.jpeg",
-    alt: "Power Green Poly 300 Mtr Base Quality 100 Pcs",
-    tag: "Base Quality",
-    tagGold: false,
-    title: "Power Green Poly · 300 Mtr",
-    description: "Power Green Poly — reliable base-quality 300-meter spun polyester thread packed 100 pieces per box.",
-    specs: ["300 Meters", "100 Pcs", "Base Quality"]
-  },
-  {
-    id: "sig-stock",
-    category: "boxes",
-    src: "/images/WhatsApp Image 2026-12-29 at 1.57.18 PM.jpeg",
-    alt: "Atlas Thread Bulk Stock & Inventory",
-    tag: "Ready Stock",
-    tagGold: false,
-    title: "Factory Stock & Inventory",
-    description: "Large-scale ready inventory of Atlas spun polyester boxes, Do Hathi Chhap, and bulk wholesale cartons.",
-    specs: ["Bulk Inventory", "Ready Dispatch"]
-  },
   {
     id: "sig-1",
     category: "polyester",
@@ -205,6 +171,39 @@ const SIGNATURE_PRODUCTS = [
     title: "Official Shade & Swatch Cards",
     description: "Physical thread swatch books covering Pure Polyester and Fancy Yarn codes for exact bulk shade matching.",
     specs: ["RMY Coded", "100+ Swatches"]
+  },
+  {
+    id: "sig-800m",
+    category: "800m",
+    src: "/images/WhatsApp Image 2026-12-29 at 1.57.12 PM.jpeg",
+    alt: "Atlas 800 Mtr Super Fine 40 Pieces",
+    tag: "Super Fine",
+    tagGold: true,
+    title: "Atlas 800 Mtr · Super Fine",
+    description: "Super Fine 800-meter spun polyester thread box with 40 precision-wound pieces for high-speed tailoring and lasting seams.",
+    specs: ["800 Meters", "40 Pieces", "Super Fine"]
+  },
+  {
+    id: "sig-pgreen",
+    category: "polyester",
+    src: "/images/WhatsApp Image 2026-12-29 at 1.57.19 PM.jpeg",
+    alt: "Power Green Poly 300 Mtr Base Quality 100 Pcs",
+    tag: "Base Quality",
+    tagGold: false,
+    title: "Power Green Poly · 300 Mtr",
+    description: "Power Green Poly — reliable base-quality 300-meter spun polyester thread packed 100 pieces per box.",
+    specs: ["300 Meters", "100 Pcs", "Base Quality"]
+  },
+  {
+    id: "sig-stock",
+    category: "boxes",
+    src: "/images/WhatsApp Image 2026-12-29 at 1.57.18 PM.jpeg",
+    alt: "Atlas Thread Bulk Stock & Inventory",
+    tag: "Ready Stock",
+    tagGold: false,
+    title: "Factory Stock & Inventory",
+    description: "Large-scale ready inventory of Atlas spun polyester boxes, Do Hathi Chhap, and bulk wholesale cartons.",
+    specs: ["Bulk Inventory", "Ready Dispatch"]
   }
 ];
 
