@@ -51,10 +51,7 @@ export default function Footer() {
                   <a href="#products">Atlas New Pack 185 Mtr</a>
                 </li>
                 <li>
-                  <a href="#products">Atlas 800mtr</a>
-                </li>
-                <li>
-                  <a href="#products">Power Green Poly</a>
+                  <a href="#products">Atlas 800 Mtr</a>
                 </li>
                 <li>
                   <a href="#products">Do Hathi Chhap No. 10</a>
