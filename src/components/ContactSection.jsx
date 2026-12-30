@@ -98,7 +98,7 @@ export default function ContactSection() {
                     onChange={handleChange}
                   >
                     <option value="Atlas 800 Mtr (Super Fine)">Atlas 800 Mtr (Super Fine · 40 Pcs)</option>
-                    <option value="Power Green Poly (300 Mtr)">Power Green Poly (300 Mtr · Base Quality)</option>
+                    <option value="Power Green Poly (800 Mtr)">Power Green Poly (800 Mtr)</option>
                     <option value="Atlas Super 300 Mtr">Atlas Super (300 Mtr)</option>
                     <option value="Atlas Gold 300 Mtr">Atlas Gold (300 Mtr)</option>
                     <option value="Atlas New Pack 185 Mtr">Atlas New Pack (185 Mtr)</option>

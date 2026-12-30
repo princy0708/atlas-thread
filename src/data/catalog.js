@@ -187,12 +187,12 @@ const SIGNATURE_PRODUCTS = [
     id: "sig-pgreen",
     category: "polyester",
     src: "/images/WhatsApp Image 2026-12-29 at 1.57.19 PM.jpeg",
-    alt: "Power Green Poly 300 Mtr Base Quality 100 Pcs",
-    tag: "Base Quality",
+    alt: "Power Green Poly 800 Mtr",
+    tag: "800 Mtr",
     tagGold: false,
-    title: "Power Green Poly · 300 Mtr",
-    description: "Power Green Poly — reliable base-quality 300-meter spun polyester thread packed 100 pieces per box.",
-    specs: ["300 Meters", "100 Pcs", "Base Quality"]
+    title: "Power Green Poly · 800 Mtr",
+    description: "Power Green Poly — high-strength 800-meter spun polyester thread.",
+    specs: ["800 Meters", "Spun Polyester"]
   },
   {
     id: "sig-stock",
@@ -306,11 +306,11 @@ const EXTRA_ITEMS_RAW = [
   { file: "WhatsApp Image 2026-12-29 at 1.57.17 PM (2).jpeg", cat: "boxes", label: "Inventory Stock", tag: "Stock", desc: "Wholesale box assortment ready for pan-India dispatch." },
   { file: "WhatsApp Image 2026-12-29 at 1.57.18 PM (1).jpeg", cat: "boxes", label: "Atlas Carton Stack", tag: "Stock", desc: "Full stack of Atlas yellow & orange boxes in stock." },
   { file: "WhatsApp Image 2026-12-29 at 1.57.18 PM (2).jpeg", cat: "boxes", label: "Atlas Carton Stack", tag: "Stock", desc: "Bulk carton stock of Atlas spun polyester threads." },
-  { file: "WhatsApp Image 2026-12-29 at 1.57.19 PM (1).jpeg", cat: "polyester", label: "Power Green Poly", tag: "Base Quality", desc: "Power Green Poly · 300 mtr · 100 pcs base quality box." },
-  { file: "WhatsApp Image 2026-12-29 at 1.57.19 PM (2).jpeg", cat: "polyester", label: "Power Green Poly", tag: "Base Quality", desc: "Power Green Poly · 300 mtr · 100 pcs base quality box." },
-  { file: "WhatsApp Image 2026-12-29 at 1.57.20 PM.jpeg", cat: "polyester", label: "Power Green Poly", tag: "Base Quality", desc: "Power Green Poly · 300 mtr · 100 pcs base quality box." },
-  { file: "WhatsApp Image 2026-12-29 at 1.57.20 PM (1).jpeg", cat: "polyester", label: "Power Green Poly", tag: "Base Quality", desc: "Power Green Poly · 300 mtr · 100 pcs base quality box." },
-  { file: "WhatsApp Image 2026-12-29 at 1.57.20 PM (2).jpeg", cat: "polyester", label: "Power Green Poly", tag: "Base Quality", desc: "Power Green Poly · 300 mtr · 100 pcs base quality box." }
+  { file: "WhatsApp Image 2026-12-29 at 1.57.19 PM (1).jpeg", cat: "polyester", label: "Power Green Poly", tag: "800 Mtr", desc: "Power Green Poly · 800 mtr spun polyester thread." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.19 PM (2).jpeg", cat: "polyester", label: "Power Green Poly", tag: "800 Mtr", desc: "Power Green Poly · 800 mtr spun polyester thread." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.20 PM.jpeg", cat: "polyester", label: "Power Green Poly", tag: "800 Mtr", desc: "Power Green Poly · 800 mtr spun polyester thread." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.20 PM (1).jpeg", cat: "polyester", label: "Power Green Poly", tag: "800 Mtr", desc: "Power Green Poly · 800 mtr spun polyester thread." },
+  { file: "WhatsApp Image 2026-12-29 at 1.57.20 PM (2).jpeg", cat: "polyester", label: "Power Green Poly", tag: "800 Mtr", desc: "Power Green Poly · 800 mtr spun polyester thread." }
 ];
 
 export const ALL_PRODUCTS = [
