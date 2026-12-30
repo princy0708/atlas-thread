@@ -236,7 +236,6 @@ const EXTRA_ITEMS_RAW = [
   { file: "WhatsApp Image 2026-12-29 at 10.33.08 AM (1).jpeg", cat: "bundles", label: "Atlas Yarn Pack", tag: "Bundles", desc: "Complete Atlas yarn pack for wholesale & retail counters." },
 
   // Industrial Cones (14 additional)
-  { file: "WhatsApp Image 2026-12-29 at 10.33.09 AM (1).jpeg", cat: "cones", label: "Industrial Cones", tag: "Cones", desc: "Factory-wound dyed thread cones for garment production." },
   { file: "WhatsApp Image 2026-12-29 at 10.33.10 AM.jpeg", cat: "cones", label: "Dyed Thread Cones", tag: "Cones", desc: "Precision-wound dyed cones in rich studio shades." },
   { file: "WhatsApp Image 2026-12-29 at 10.33.10 AM (1).jpeg", cat: "cones", label: "Dyed Thread Cones", tag: "Cones", desc: "High-tenacity industrial cones for continuous stitching." },
   { file: "WhatsApp Image 2026-12-29 at 10.33.11 AM.jpeg", cat: "cones", label: "Studio Cones", tag: "Cones", desc: "Pink, brown, teal & mustard cones for apparel units." },
